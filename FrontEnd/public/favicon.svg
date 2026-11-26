@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" fill="none" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="boltGradient" x1="11" x2="49" y1="8" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7"/>
+      <stop offset="0.55" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="ringGradient" x1="12" x2="52" y1="8" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#12181A"/>
+  <circle cx="32" cy="32" r="29" stroke="url(#ringGradient)" stroke-opacity="0.55" stroke-width="2"/>
+  <path
+    fill="url(#boltGradient)"
+    d="M33.86 55.95c-.83 1.05-2.53.47-2.53-.87V42.2a2.83 2.83 0 0 0-2.83-2.83H14.28c-1.15 0-1.82-1.3-1.15-2.24l9.35-13.09c1.34-1.87 0-4.47-2.3-4.47H2.97c-1.15 0-1.82-1.3-1.15-2.24L13.94.36c.27-.37.7-.59 1.15-.59h36.12c1.15 0 1.82 1.3 1.15 2.24l-9.35 13.09c-1.34 1.87 0 4.47 2.3 4.47h14.22c1.18 0 1.84 1.36 1.11 2.29L33.86 55.95z"
+    transform="translate(6 4) scale(.82)"
+  />
+</svg>

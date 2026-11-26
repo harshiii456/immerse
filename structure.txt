@@ -1,0 +1,43 @@
+.
+├── FrontEnd
+│   ├── README.md
+│   ├── eslint.config.js
+│   ├── index.html
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── postcss.config.js
+│   ├── public
+│   │   ├── favicon.svg
+│   │   ├── icons.svg
+│   │   ├── immerse-logo.png
+│   │   └── immerse-touch-icon.png
+│   ├── src
+│   │   ├── App.css
+│   │   ├── App.jsx
+│   │   ├── assets
+│   │   ├── components
+│   │   ├── config
+│   │   ├── index.css
+│   │   ├── main.jsx
+│   │   ├── pages
+│   │   └── services
+│   ├── tailwind.config.js
+│   └── vite.config.js
+├── README.md
+├── backend
+│   ├── package-lock.json
+│   ├── package.json
+│   └── src
+│       ├── app.js
+│       ├── config
+│       ├── controllers
+│       ├── middlewares
+│       ├── models
+│       ├── routes
+│       ├── server.js
+│       └── services
+├── package-lock.json
+├── package.json
+└── structure.txt
+
+17 directories, 24 files
